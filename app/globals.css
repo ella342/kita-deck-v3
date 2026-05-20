@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kita-dark: #0A1F0F;
+  --color-kita-cream: #F5F2EB;
+  --color-kita-accent: #4CAF72;
+  --color-kita-muted: #8A9E8F;
+  --color-kita-card: #0F2A16;
+  --color-kita-border: #1C3A24;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-card: 12px;
+}
+
+@layer base {
+  html, body {
+    background-color: #0A1F0F;
+    color: #F5F2EB;
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  .card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(76, 175, 114, 0.15);
+  }
+}
